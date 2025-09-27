@@ -1,0 +1,692 @@
+:root {
+    --activeColor: white;
+    --animationTextWidth:0px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo {
+    font-family: "Montserrat", sans-serif;
+}
+
+a,
+p {
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    color: #748182;
+    font-size: 14px;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.bg2 {
+    background-color: #f7f7f7;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 25px;
+
+}
+
+h5 {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+h6 {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav {
+    z-index: 9999;
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 18px;
+}
+
+.nav-link {
+    font-size: 14px;
+}
+
+.active {
+    position: relative;
+
+}
+
+.nav-link {
+    padding: 0 !important;
+    display: inline;
+}
+
+.active::after {
+    content: '';
+    font-weight: bold;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 0%;
+    animation: activeAnimation 0.5s forwards ease;
+    background-color: var(--activeColor);
+    transition: width 0.5s ease;
+}
+
+@keyframes activeAnimation {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+#overlay {
+    background-color: rgba(0, 0, 0, 0.65);
+    overflow: hidden;
+}
+
+#overlay h5 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.text-changing h1{
+    text-wrap: nowrap; 
+}
+.text-changing h1 span {
+    font-size: 60px;
+    display: inline-block;
+    overflow: hidden;
+    text-wrap: nowrap;
+}
+.animation-text h1::after {
+    content: "|";
+    color: white;
+    animation: cursor-opacity 1.4s infinite;
+    font-size: 43px;
+    font-weight: bold;
+    
+}
+
+
+
+
+@keyframes cursor-opacity {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.animation-text::before {
+    content: "";
+    color: white;
+    animation: text 12s infinite;
+    font-size: 60px;
+}
+
+    @keyframes text {
+      0%   { content: ""; }
+      2%   { content: "L"; }
+      4%   { content: "La"; }
+      6%   { content: "Lar"; }
+      8%   { content: "Larr"; }
+      10%  { content: "Larry"; }
+      12%  { content: "Larry "; }
+      14%  { content: "Larry D"; }
+      16%  { content: "Larry Da"; }
+      18%  { content: "Larry Dan"; }
+      20%  { content: "Larry Dani"; }
+      22%  { content: "Larry Danie"; }
+      24%  { content: "Larry Daniel"; }
+      26%  { content: "Larry Daniels"; }
+      30%  { content: "Larry Daniels"; }
+      32%  { content: "Larry Daniel"; }
+      34%  { content: "Larry Danie"; }
+      36%  { content: "Larry Dani"; }
+      38%  { content: "Larry Dan"; }
+      40%  { content: "Larry Da"; }
+      42%  { content: "Larry D"; }
+      44%  { content: "Larry "; }
+      46%  { content: "Larry"; }
+      48%  { content: "Larr"; }
+      50%  { content: "Lar"; }
+      52%  { content: "La"; }
+      54%  { content: "L"; }
+      56%  { content: ""; }
+
+      58%  { content: "D"; }
+      60%  { content: "De"; }
+      62%  { content: "Dev"; }
+      64%  { content: "Deve"; }
+      66%  { content: "Devel"; }
+      68%  { content: "Develo"; }
+      70%  { content: "Develop"; }
+      72%  { content: "Develope"; }
+      74%  { content: "Developer"; }
+      78%  { content: "Developer"; }
+      80%  { content: "Develope"; }
+      82%  { content: "Develop"; }
+      84%  { content: "Develo"; }
+      86%  { content: "Devel"; }
+      88%  { content: "Deve"; }
+      90%  { content: "Dev"; }
+      92%  { content: "De"; }
+      94%  { content: "D"; }
+      96%  { content: ""; }
+
+      97%  { content: "D"; }
+      98%  { content: "De"; }
+      99%  { content: "Des"; }
+      100% { content: "Designer"; }
+    }
+
+
+
+
+@media screen and (max-width:988px) {
+    #overlay h5 {
+        font-size: 40px;
+        font-weight: 800;
+    }
+
+    .text-changing h1 span {
+        font-size: 50px;
+    }
+
+    .text-changing h1::after {
+
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    #overlay h5 {
+        font-size: 20px;
+        font-weight: 800;
+    }
+
+    .text-changing h1 span {
+        font-size: 30px;
+    }
+
+    .text-changing h1::after {
+
+        font-size: 30px;
+    }
+}
+
+.text-changing h1 span:nth-child(1) {
+    font-weight: lighter;
+}
+
+.text-changing h1 span:nth-child(2) {
+    font-weight: 400;
+}
+
+.socialIcons .icons {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+.text1 {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    animation-timing-function: steps(14);
+}
+
+@keyframes eraseAnimation {
+    from {
+        width: var(--animationTextWidth);
+    }
+
+    to {
+        width: 0;
+    }
+}
+
+@keyframes appearAnimation {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: var(--animationTextWidth);
+    }
+}
+
+
+.about {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.about .image {
+    position: relative;
+}
+
+.about img {
+    vertical-align: middle;
+}
+
+.about .backgroundDots {
+    background-image: url("../images/dots.png");
+
+    width: 100%;
+    height: 75%;
+    background-repeat: repeat;
+    z-index: -1;
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+}
+
+.about h3 {
+    font-size: 30px;
+}
+
+.about .subTitle {
+    color: #999999;
+    font-size: 14px;
+}
+
+.about p {
+    color: #748182;
+    font-size: 14px;
+}
+
+.about .b1 {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+
+.about .b2 {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.about .b1:hover {
+    background-color: white;
+    color: black
+}
+
+.about .b2:hover {
+    background-color: black;
+    color: white
+}
+
+
+.services {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.services .boxesContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 20px;
+}
+
+.services .boxesContainer .box {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 15px;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    width: calc((100% - 40px) / 3);
+    box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width:988px) {
+    .services .boxesContainer .box {
+        font-size: 30px;
+        width: 100%;
+    }
+}
+
+.services .icons {
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 50%;
+    color: black;
+    background-color: #f7f7f7;
+
+}
+
+.services .icons:hover {
+    color: white;
+    background-color: black;
+}
+
+
+.works {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.works .menu {
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    gap: 40px;
+}
+
+.works .active::after {
+    background-color: black;
+}
+
+
+.works .All {
+    overflow: hidden;
+    padding: 10px;
+}
+
+.works .overlay {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: calc(100% - 40px);
+    height: calc(100% - 40px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+
+}
+
+.works .overlay a {
+    display: block;
+    text-align: center;
+    font-size: 12px !important;
+    width: 25px;
+    height: 25px;
+    line-height: 25px;
+    border-radius: 50%;
+    color: white;
+    transform: translateY(40px);
+    background-color: black;
+    transition: all 0.5s ease;
+}
+
+.works .All:hover .overlay {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.works .All:hover a {
+    transform: translateY(0px);
+}
+
+
+
+.works .overlay a:hover {
+    color: black;
+    background-color: white;
+}
+
+
+
+.clients {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.clients .courselContent {
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 20px;
+    margin-bottom: 20px;
+}
+
+.clients .active::after {
+    background-color: rgb(66, 65, 65);
+    border-radius: 50%;
+    height: 0px;
+    width: 0px;
+}
+
+.clients .carousel-inner img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+}
+
+.carousel-indicators [type='button'] {
+    background-color: gray;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    border: 0px;
+}
+
+.stats {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.statistics {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+
+.statistics .box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 15px;
+    width: calc(100% / 4);
+}
+
+@media screen and (max-width:988px) {
+    .statistics {
+        flex-direction: column;
+    }
+
+    .statistics .box {
+        width: 100%;
+    }
+}
+
+.statistics svg {
+    font-size: 25px;
+    color: black;
+}
+
+.team {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.team .boxesContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px
+}
+
+.team .boxesContainer .box {
+    width: calc((100% - 60px) / 3);
+
+}
+
+@media screen and (max-width:988px) {
+    .team .boxesContainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .team .boxesContainer .box {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+.team .boxesContainer .box>div:first-child {
+    position: relative;
+    overflow: hidden;
+}
+
+.team .boxesContainer .box img {
+    width: 100%;
+    transition: all 1s ease;
+
+}
+
+.team .boxesContainer .box .overlay {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+    transform: scale(0) rotateY(180deg);
+    transition: all 1s ease;
+
+}
+
+
+.team .boxesContainer .box:hover .overlay {
+    transform: scale(1);
+}
+
+.team .boxesContainer .box:hover img {
+    transform: scale(1.2);
+}
+
+.team .boxesContainer .box .overlay a {
+    display: block;
+    text-align: center;
+    font-size: 20px !important;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    color: white;
+    background-color: black;
+}
+
+.team .boxesContainer .box .overlay a:hover {
+    color: black;
+    background-color: white;
+}
+
+.team .boxesContainer .box>div:last-child {
+    padding: 10px;
+    background-color: rgba(52, 52, 52, .8);
+    color: white;
+    text-align: center;
+    border-radius: 0 0 5px 5px;
+}
+
+
+.contact {
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+.contact .info .box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: calc(100% / 3);
+    gap: 20px;
+}
+
+.contact .info .box a {
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    color: black;
+    background-color: #f7f7f7;
+    transition: color, background-color 0.6s ease;
+}
+
+.contact .info .box:hover a {
+    color: white;
+    background-color: black;
+}
+
